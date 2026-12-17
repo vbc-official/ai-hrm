@@ -14,6 +14,8 @@ metadata:
 
 # AI HRM - Tổng hợp hồ sơ & Báo cáo nhân sự
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill hỗ trợ phòng nhân sự (HRBP, C&B, Tuyển dụng, HR Ops) chuẩn hóa dữ liệu hồ sơ nhân viên, xuất báo cáo quản trị nhân sự định kỳ, theo dõi hội nhập 30-60-90 ngày, tổng hợp đánh giá KPI/OKR và kiểm soát tuân thủ pháp luật lao động Việt Nam.
 
 ## Khi nào kích hoạt (When to Use)

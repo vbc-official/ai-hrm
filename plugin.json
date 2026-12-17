@@ -1,6 +1,6 @@
 {
   "name": "ai-hrm",
-  "displayName": "AI HRM - Tổng hợp hồ sơ và báo cáo nhân sự",
+  "displayName": "AI HRM - Compile HR profiles, onboarding, and people reports | Tổng hợp hồ sơ và báo cáo nhân sự",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-hrm",
   "homepage": "https://github.com/vbc-official/ai-hrm",
-  "description": "Tổng hợp hồ sơ và báo cáo nhân sự. Dành cho Phòng nhân sự.",
+  "description": "Compile HR profiles, onboarding, and people reports. Tổng hợp hồ sơ và báo cáo nhân sự. Target: HR Departments / Phòng nhân sự.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi cần lập báo cáo nhân sự tháng/quý với các chỉ số cốt lõi: Headcount, Turnover Rate, Absenteeism Rate, Time-to-Hire",
