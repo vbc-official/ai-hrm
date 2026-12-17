@@ -1,6 +1,6 @@
-# AI HRM (`AI-50`)
+# AI HRM
 
-> **Tổng hợp hồ sơ và báo cáo nhân sự.** — Dành cho **Phòng nhân sự** | Phân nhóm: **Có thể thu phí** | Danh mục: `New Skills, Business`
+> **Tổng hợp hồ sơ và báo cáo nhân sự.** - Dành cho **Phòng nhân sự** | Phân nhóm: **Có thể thu phí** | Danh mục: `New Skills, Business`
 
 Tổng hợp hồ sơ và báo cáo nhân sự.
 
@@ -16,17 +16,16 @@ Tổng hợp hồ sơ và báo cáo nhân sự.
 
 ## Quy trình thực hiện (Workflow)
 
-1. Rà soát tính đầy đủ của hồ sơ nhân sự: Mã NV, Họ tên, Phòng ban, Ngày nhận việc, Loại HĐLĐ, Ngày hết hạn HĐ, Mức lương đóng BHXH, Quỹ phép năm.
-2. Đánh dấu các trường bị thiếu hoặc sai lệch:
-3. **Headcount**: Tổng nhân sự đầu kỳ, tuyển mới, nghỉ việc, cuối kỳ (phân theo phòng ban & loại hợp đồng).
-4. **Turnover Rate (%)**: `(Số nhân sự nghỉ việc trong kỳ / Trung bình Headcount đầu & cuối kỳ) × 100`. Tách riêng tỷ lệ nghỉ việc tự nguyện (Voluntary) và ngoài ý muốn (Involuntary) cũng như nghỉ việc trong thời gian thử việc (Early Attrition < 90 ngày).
-5. **Absenteeism Rate (%)**: `(Tổng ngày vắng mặt không phép hoặc nghỉ ốm đột xuất / Tổng ngày công chuẩn) × 100`.
-6. **Time-to-Hire (ngày)**: Trung bình số ngày từ khi mở yêu cầu tuyển dụng (hoặc nhận CV đạt chuẩn) đến khi ứng viên ký offer.
+1. Kiểm tra chất lượng dữ liệu & Chuẩn hóa hồ sơ
+2. Tính toán Bộ chỉ số Dashboard Nhân sự hàng tháng
+3. Tổng hợp đánh giá KPI/OKR & Lộ trình Onboarding 30-60-90
+4. Rà soát tuân thủ Bộ luật Lao động Việt Nam
+5. Phân tích nguyên nhân biến động & Đề xuất giữ chân nhân sự
 
 ## Tài liệu bên trong
 
-- [skills/ai-hrm/SKILL.md](./skills/ai-hrm/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-hrm/references/templates.md](./skills/ai-hrm/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-hrm/SKILL.md](./skills/ai-hrm/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-hrm/references/templates.md](./skills/ai-hrm/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -48,5 +47,5 @@ Chép thư mục `skills/ai-hrm/` vào thư mục skills tương ứng (`~/.gemi
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

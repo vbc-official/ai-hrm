@@ -12,7 +12,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI HRM — Tổng hợp hồ sơ & Báo cáo nhân sự
+# AI HRM - Tổng hợp hồ sơ & Báo cáo nhân sự
 
 Skill hỗ trợ phòng nhân sự (HRBP, C&B, Tuyển dụng, HR Ops) chuẩn hóa dữ liệu hồ sơ nhân viên, xuất báo cáo quản trị nhân sự định kỳ, theo dõi hội nhập 30-60-90 ngày, tổng hợp đánh giá KPI/OKR và kiểm soát tuân thủ pháp luật lao động Việt Nam.
 
@@ -30,9 +30,9 @@ Khi dữ liệu đầu vào chưa đầy đủ, áp dụng các mặc định ch
 
 | Nhóm thông tin | Đầu vào kỳ vọng | Mặc định thông minh (Smart Defaults) |
 |---|---|---|
-| **Quy mô & Cơ cấu** | Danh sách nhân sự theo phòng ban, cấp bậc, loại hợp đồng | Doanh nghiệp SME 30–200 nhân sự, chia theo Khối Vận hành, Kinh doanh, Hỗ trợ |
+| **Quy mô & Cơ cấu** | Danh sách nhân sự theo phòng ban, cấp bậc, loại hợp đồng | Doanh nghiệp SME 30-200 nhân sự, chia theo Khối Vận hành, Kinh doanh, Hỗ trợ |
 | **Biến động kỳ báo cáo** | Số tuyển mới, nghỉ việc (tự nguyện/bắt buộc), ngày công nghỉ | Kỳ báo cáo theo tháng dương lịch; tính Turnover = Nghỉ việc / Headcount TB |
-| **Chu kỳ đánh giá** | Dữ liệu điểm KPI (%) hoặc tiến độ OKR (0.0–1.0) | Thang xếp loại 4–5 bậc (Xuất sắc, Vượt kỳ vọng, Đạt, Cần cải thiện) |
+| **Chu kỳ đánh giá** | Dữ liệu điểm KPI (%) hoặc tiến độ OKR (0.0-1.0) | Thang xếp loại 4-5 bậc (Xuất sắc, Vượt kỳ vọng, Đạt, Cần cải thiện) |
 | **Khung pháp lý** | Loại HĐLĐ, ngày vào làm, ngày hết thử việc, số phép đã dùng | Áp dụng Bộ luật Lao động 2019 (VN): thử việc tối đa 60 ngày (ĐH trở lên), phép năm cơ bản 12 ngày/năm |
 
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
@@ -58,7 +58,7 @@ Khi dữ liệu đầu vào chưa đầy đủ, áp dụng các mặc định ch
    - **90 ngày**: Đạt KPI chuẩn vị trí, hoàn thành đánh giá thử việc trước hạn tối thiểu 7 ngày và chốt lộ trình phát triển 6 tháng tiếp theo.
 
 ### Bước 4: Rà soát tuân thủ Bộ luật Lao động Việt Nam
-Tạo danh sách cảnh báo theo mốc thời gian (trước 15–30 ngày):
+Tạo danh sách cảnh báo theo mốc thời gian (trước 15-30 ngày):
 - **Thử việc**: Tối đa 180 ngày (quản lý doanh nghiệp), 60 ngày (cao đẳng/đại học trở lên), 30 ngày (trung cấp/công nhân kỹ thuật), 6 ngày (lao động khác); lương thử việc tối thiểu 85% lương chính thức.
 - **Hợp đồng lao động (HĐLĐ)**: Theo dõi thời hạn HĐLĐ xác định thời hạn (tối đa 36 tháng, chỉ ký nối tiếp tối đa 2 lần trước khi chuyển sang không xác định thời hạn).
 - **Phép năm**: 12 ngày/năm (điều kiện bình thường), cộng thêm 1 ngày mỗi 5 năm thâm niên; cảnh báo nhân sự tồn phép lớn vào Q4 để lên kế hoạch nghỉ bù/thanh toán đúng quy định.
@@ -66,18 +66,18 @@ Tạo danh sách cảnh báo theo mốc thời gian (trước 15–30 ngày):
 
 ### Bước 5: Phân tích nguyên nhân biến động & Đề xuất giữ chân nhân sự
 1. Đối chiếu dữ liệu **Exit Interview** (lý do nghỉ việc chính: thu nhập, quản lý trực tiếp, áp lực công việc, cơ hội thăng tiến) theo từng phòng ban.
-2. Tính toán chi phí thay thế ước tính (`1.5x – 3x` lương tháng cho vị trí chuyên môn) khi tỷ lệ nghỉ việc vượt ngưỡng cảnh báo.
-3. Đề xuất 2–3 hành động can thiệp ngắn hạn cho tháng tới:
+2. Tính toán chi phí thay thế ước tính (`1.5x - 3x` lương tháng cho vị trí chuyên môn) khi tỷ lệ nghỉ việc vượt ngưỡng cảnh báo.
+3. Đề xuất 2-3 hành động can thiệp ngắn hạn cho tháng tới:
    - Điều chỉnh nguồn tuyển dụng hoặc rút ngắn quy trình phỏng vấn cho vị trí có Time-to-Hire `> 35 ngày`.
    - Tổ chức buổi đối thoại 1-on-1 giữa HRBP và nhân sự trọng yếu ở phòng ban có Turnover tăng đột biến.
    - Rà soát lại cơ cấu phụ cấp/thưởng KPI nếu nhóm nhân sự đạt KPI cao có dấu hiệu rời đi.
 
 ## Cấu trúc đầu ra (Output Deliverable Blueprint)
 
-1. **Tóm tắt điều hành Nhân sự (HR Executive Summary)**: 3–5 điểm nhấn quan trọng nhất trong kỳ và các rủi ro cần Ban Giám đốc quyết định.
+1. **Tóm tắt điều hành Nhân sự (HR Executive Summary)**: 3-5 điểm nhấn quan trọng nhất trong kỳ và các rủi ro cần Ban Giám đốc quyết định.
 2. **Bảng Dashboard Chỉ số Nhân sự**: Trình bày Headcount, Turnover, Absenteeism, Time-to-Hire kèm so sánh tháng trước (MoM) và ngưỡng cảnh báo.
 3. **Báo cáo tổng hợp KPI/OKR & Tiến độ Onboarding**: Phân loại hiệu suất theo phòng ban và tình trạng nhân sự đang thử việc.
-4. **Danh sách nhắc việc Tuân thủ Pháp lý (Compliance Alerts)**: Bảng hành động theo mức độ khẩn cấp (Đỏ: < 7 ngày; Vàng: 7–30 ngày).
+4. **Danh sách nhắc việc Tuân thủ Pháp lý (Compliance Alerts)**: Bảng hành động theo mức độ khẩn cấp (Đỏ: < 7 ngày; Vàng: 7-30 ngày).
 5. **Khuyến nghị hành động cho HRBP & C&B**: Các đầu việc cụ thể cho tháng tới kèm người phụ trách và thời hạn.
 6. **Phụ lục Chỉ số Tuyển dụng & Giữ chân**: Theo dõi nguồn ứng viên hiệu quả nhất và tỷ lệ đạt thử việc (Pass Probation Rate) theo từng phòng ban.
 7. **Kế hoạch truyền thông nội bộ (nếu có biến động lớn)**: Ghi chú các thông điệp cần thống nhất với trưởng bộ phận khi thay đổi chính sách phép, thưởng hoặc cơ cấu nhóm.
