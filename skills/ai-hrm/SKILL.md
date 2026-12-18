@@ -1,7 +1,7 @@
 ---
 name: ai-hrm
 description: >-
-  Use when applying AI HRM: Tổng hợp hồ sơ và báo cáo nhân sự: xây dựng dashboard nhân sự hàng tháng (Headcount, Turnover Rate, Absenteeism, Time-to-Hire), kế hoạch onboarding 30-60-90 ngày, tổng hợp đánh giá KPI/OKR và nhắc nhở tuân thủ Bộ luật Lao động Việt Nam (HĐLĐ, thử việc, phép năm, BHXH).
+  Use when you need to compile HR profiles, onboarding, and people reports | Kích hoạt khi cần tổng hợp hồ sơ và báo cáo nhân sự.
 ---
 
 # AI HRM - Tổng hợp hồ sơ & Báo cáo nhân sự
