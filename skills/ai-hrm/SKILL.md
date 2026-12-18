@@ -1,15 +1,7 @@
 ---
 name: ai-hrm
-description: "Tổng hợp hồ sơ và báo cáo nhân sự: xây dựng dashboard nhân sự hàng tháng (Headcount, Turnover Rate, Absenteeism, Time-to-Hire), kế hoạch onboarding 30-60-90 ngày, tổng hợp đánh giá KPI/OKR và nhắc nhở tuân thủ Bộ luật Lao động Việt Nam (HĐLĐ, thử việc, phép năm, BHXH)."
-metadata:
-  code: "AI-50"
-  title: "AI HRM"
-  group: "Có thể thu phí"
-  priority: null
-  score: null
-  target_users: "Phòng nhân sự"
-  menu_categories: ["New Skills", "Business"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI HRM: Tổng hợp hồ sơ và báo cáo nhân sự: xây dựng dashboard nhân sự hàng tháng (Headcount, Turnover Rate, Absenteeism, Time-to-Hire), kế hoạch onboarding 30-60-90 ngày, tổng hợp đánh giá KPI/OKR và nhắc nhở tuân thủ Bộ luật Lao động Việt Nam (HĐLĐ, thử việc, phép năm, BHXH).
 ---
 
 # AI HRM - Tổng hợp hồ sơ & Báo cáo nhân sự

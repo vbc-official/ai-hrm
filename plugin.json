@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-hrm",
-  "homepage": "https://github.com/vbc-official/ai-hrm",
+  "homepage": "https://github.com/vbc-official",
   "description": "Compile HR profiles, onboarding, and people reports. Tổng hợp hồ sơ và báo cáo nhân sự. Target: HR Departments / Phòng nhân sự.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
